@@ -6,9 +6,9 @@
   "updated_on": "2026-09-27",
   "phase": "canon-style-rewrite-complete",
   "remote": {
-    "configured": false,
-    "repository": null,
-    "changes_made": false
+    "configured": true,
+    "repository": "https://github.com/gm5206663-bit/supergirl-adrian-vale",
+    "changes_made": true
   },
   "continuity": {
     "series": "Supergirl (2015 television series)",

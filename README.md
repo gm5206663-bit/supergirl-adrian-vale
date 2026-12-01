@@ -1,10 +1,10 @@
-<!-- GENERATED from foundation/CURRENT_STATE_MANIFEST.json; SHA256: fe5a68aeef9a95df4948b4c5258eb36618649679aeb495cd9296f43a6f7e2200 -->
+<!-- GENERATED from foundation/CURRENT_STATE_MANIFEST.json; SHA256: b0bd602df2ae2b6dd11fcccbc8bd65451e29c75ff186f76a44a30a29fc93e228 -->
 
 # Supergirl — Adrian Vale
 
 ## The actual project files
 
-This is the local, GitHub-ready working project—not another generic DC questionnaire kit. It records the author's chosen Supergirl premise, foundations, original draft, canon research, state and executable checks.
+This is the working project—not another generic DC questionnaire kit. It records the author's chosen Supergirl premise, foundations, original draft, canon research, state and executable checks.
 
 **Epoch:** v1 · **Revision:** foundation-022  
 **Accepted chapter edge:** 30 · **Next chapter:** 31  
@@ -15,7 +15,7 @@ This is the local, GitHub-ready working project—not another generic DC questio
 **U23 public identity:** complete suit/mask for interventions; civilian identity protected. Visual resemblance is out-of-world only. See `bible/PUBLIC_IDENTITY_AND_COSTUME.md`.
 
 
-**Not published to GitHub.** No remote repository is configured. Local preparation does not imply permission to create or push a repository.
+**Published project:** [https://github.com/gm5206663-bit/supergirl-adrian-vale](https://github.com/gm5206663-bit/supergirl-adrian-vale). Publication does not supply chapter acceptance or permission for unrelated changes.
 
 ## Start here
 

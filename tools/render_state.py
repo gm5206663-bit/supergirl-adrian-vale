@@ -26,6 +26,12 @@ def make_views(root):
         common += '\n\n**Latest audit:** `'+m['active_audit']['path']+'` (dated findings; current acceptance state is shown above).\n'
     if m['identity'].get('public_identity_policy'):
         common += '\n**U23 public identity:** complete suit/mask for interventions; civilian identity protected. Visual resemblance is out-of-world only. See `bible/PUBLIC_IDENTITY_AND_COSTUME.md`.\n'
+    remote = m['remote']
+    publication = (
+        '**Published project:** [' + remote['repository'] + '](' + remote['repository'] + '). Publication does not supply chapter acceptance or permission for unrelated changes.'
+        if remote['configured'] and remote.get('repository') else
+        '**No publication destination recorded.** Local preparation does not imply permission to create or push a repository.'
+    )
     latest_chapter=m['drafts'][-1]['chapter']
     accepted_lines='\n'.join(f"- [Chapter {c['number']}]({c['path']}): {c['acceptance_receipt']}" for c in m['accepted_chapters']) or '- None yet.'
     release_label = 'TECHNICALLY READY — author acceptance remains separate' if m['release']['ready'] else 'BLOCKED — outstanding candidate reviews/conflicts'
@@ -33,11 +39,11 @@ def make_views(root):
 
 ## The actual project files
 
-This is the local, GitHub-ready working project—not another generic DC questionnaire kit. It records the author's chosen Supergirl premise, foundations, original draft, canon research, state and executable checks.
+This is the working project—not another generic DC questionnaire kit. It records the author's chosen Supergirl premise, foundations, original draft, canon research, state and executable checks.
 
 {common}
 
-**Not published to GitHub.** No remote repository is configured. Local preparation does not imply permission to create or push a repository.
+{publication}
 
 ## Start here
 
@@ -165,7 +171,7 @@ Read the latest candidate’s review and prewrite record. Adopted chapters and t
 Do not ask the author again for the choices already above. Do not treat the seal as loss of his real strength or assume Krypton could not capture him. Do not infer that the author's anger was about prose after they explicitly identified missing files.
 
 ## 9. Verification and delivery
-`python3 tools/verify.py` checks structural state; `python3 tools/selftest.py` proves defect detection; `python3 tools/verify.py --ship {latest_chapter}` checks candidate release readiness: **{release_label}**. See `audits/VALIDATION.md`. Only after review and explicit acceptance should a chapter enter chapters/ and advance the manifest. Deliver files, coverage, state and receipts together. Nothing has been pushed to GitHub.
+`python3 tools/verify.py` checks structural state; `python3 tools/selftest.py` proves defect detection; `python3 tools/verify.py --ship {latest_chapter}` checks candidate release readiness: **{release_label}**. See `audits/VALIDATION.md`. Only after review and explicit acceptance should a chapter enter chapters/ and advance the manifest. Deliver files, coverage, state and receipts together. Publication state follows the manifest remote record; it does not establish chapter acceptance.
 '''
     log = '# Serial log\n\nEvents are read from the manifest; do not maintain a second editable chronology here.\n\n'
     for e in m['events']:

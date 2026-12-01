@@ -172,5 +172,28 @@ case('family recognition cannot become unknown', lambda r:change_json(r,'codex/K
 case('U23 complete suit cannot silently disappear', lambda r:mutate_manifest(r,lambda m:m['identity']['public_identity_policy'].update(complete_suit_and_mask=False)), 'PUBLIC_IDENTITY:')
 case('visual reference cannot become in-world character', lambda r:mutate_manifest(r,lambda m:m['identity']['public_identity_policy'].update(reference_exists_in_story=True)), 'PUBLIC_IDENTITY:')
 
+# Publication rendering follows the source in both states; no story receipt changes.
+from render_state import make_views
+for configured in (False, True):
+    with tempfile.TemporaryDirectory(prefix='supergirl-publication-test-') as td:
+        root = Path(td) / 'project'
+        (root / 'foundation').mkdir(parents=True)
+        manifest = json.loads((ROOT / 'foundation/CURRENT_STATE_MANIFEST.json').read_text())
+        manifest['remote'] = {'configured': configured,
+                              'repository': 'https://github.com/example/project' if configured else None,
+                              'changes_made': configured}
+        write_json(root / 'foundation/CURRENT_STATE_MANIFEST.json', manifest)
+        views = make_views(root)
+        overview = views['README.md']
+        ok = (('**Published project:**' in overview) == configured
+              and ('**No publication destination recorded.**' in overview) != configured
+              and 'Nothing has been pushed to GitHub.' not in views['HANDOFF.md'])
+        if ok:
+            passed += 1
+            print('PASS: publication view follows configured=' + str(configured))
+        else:
+            failed += 1
+            print('FAIL: publication view follows configured=' + str(configured))
+
 print(f'\nSELFTEST: {passed}/{passed+failed} passed; {failed} failed')
 raise SystemExit(1 if failed else 0)
