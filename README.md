@@ -17,6 +17,12 @@ This is the working project—not another generic DC questionnaire kit. It recor
 
 **Published project:** [https://github.com/gm5206663-bit/supergirl-adrian-vale](https://github.com/gm5206663-bit/supergirl-adrian-vale). Publication does not supply chapter acceptance or permission for unrelated changes.
 
+## Record coverage and historical checkpoints
+
+The manifest currently records edge **30** / next **31**, with **30** accepted-ledger entries. These are existing recorded decisions, not new acceptance supplied by this navigation note. Use the chapter paths, hashes and receipts in `accepted_chapters` for the recorded reading route.
+
+The handoff's older `reading_branch` and the Chapter 8/12 endpoint pointers are retained checkpoint material, not a substitute for that route or freshly verified current continuity. `audits/VALIDATION.md` is a dated foundation-020 / Chapter 8 receipt; rerun the checks below for present results. The named historical Drive bundle was restored at `902cd16b36`, an ancestor 41 commits behind the reviewed `c91c2f1` snapshot, not a current-workshop backup. No chapter text, acceptance metadata or historical record is changed by this clarification.
+
 ## Start here
 
 | Read | Purpose |

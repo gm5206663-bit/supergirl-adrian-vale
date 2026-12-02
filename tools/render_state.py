@@ -45,6 +45,12 @@ This is the working project—not another generic DC questionnaire kit. It recor
 
 {publication}
 
+## Record coverage and historical checkpoints
+
+The manifest currently records edge **{m['accepted_edge']}** / next **{m['next_chapter']}**, with **{len(m['accepted_chapters'])}** accepted-ledger entries. These are existing recorded decisions, not new acceptance supplied by this navigation note. Use the chapter paths, hashes and receipts in `accepted_chapters` for the recorded reading route.
+
+The handoff's older `reading_branch` and the Chapter 8/12 endpoint pointers are retained checkpoint material, not a substitute for that route or freshly verified current continuity. `audits/VALIDATION.md` is a dated foundation-020 / Chapter 8 receipt; rerun the checks below for present results. The named historical Drive bundle was restored at `902cd16b36`, an ancestor 41 commits behind the reviewed `c91c2f1` snapshot, not a current-workshop backup. No chapter text, acceptance metadata or historical record is changed by this clarification.
+
 ## Start here
 
 | Read | Purpose |
@@ -115,6 +121,7 @@ Edit `foundation/CURRENT_STATE_MANIFEST.json`, then regenerate. This panel is a 
 - Historical opening anchor: {s['anchor']}
 - Accepted continuation anchor: {m.get('continuation_state',{}).get('anchor','opening')}
 - Candidate endpoint record: {m.get('candidate_endpoint','not assigned')}
+- Endpoint/branch scope: the Chapter 8 accepted and Chapter 12 candidate pointers, older reading branch and continuation metadata are retained checkpoint records, not fresh certification of continuity at the current edge. Use `accepted_chapters` for the recorded chapter paths/hashes/receipts; resolve continuity from reviewed chapter records before new work.
 - Location: {s['location']}
 - Historical opening seal: {s['seal']}; voluntary release: {s['voluntary_release']}
 - Accessible superpowers: {s['accessible_superpowers']}
@@ -157,6 +164,10 @@ Settled: male native {i['species']}; extraordinary before prison under a red sun
 Later author history: sentencing judge **{m["background"].get("sentencing_judge", "unassigned")}**. {m["background"].get("prisoner_recognition", "Recognition requires evidence.")} {m["background"].get("astra_non_acquaintance", "")}
 
 Revised reading branch: {" → ".join(m.get("reading_branch",{}).get("paths",[])) or "See manifest"}. Status: {m.get("reading_branch",{}).get("status","see manifest")}. Author facts do not silently adopt revised prose.
+
+**Historical branch clarification:** the paragraph above preserves an earlier Chapter 8–12 checkpoint. It is not the current chapter-file route. The manifest's `accepted_chapters` records the paths, hashes and receipts through the edge shown in §2. The top-level Chapter 8 accepted / Chapter 12 candidate endpoint pointers and older continuation metadata are likewise retained history; this note does not invent replacement endpoint state, promote drafts or change acceptance.
+
+**Validation provenance:** `audits/VALIDATION.md` records foundation-020 / Chapter 8, not a fresh result for the current edge. The named Drive bundle restores `902cd16b36` (41 commits behind reviewed `c91c2f1`); preserve it as historical. Run the raw verifier and selftests for present results. The CI wrapper's fixed seven-pending message is historical exception reporting, not proof of seven current hash failures; it also does not authenticate acceptance. No CI exception or gate behavior is changed here.
 
 ## 5. Forbidden now
 No invented reincarnation, System, universal immunity, low-power reset, automatic omniscience, wrongful-conviction rewrite, obligatory redemption, or automatic rage each time the seal is released. No cross-fandom mechanics. No claim to have watched episodes that were only researched through summaries.

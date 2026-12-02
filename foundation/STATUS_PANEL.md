@@ -23,6 +23,7 @@ Edit `foundation/CURRENT_STATE_MANIFEST.json`, then regenerate. This panel is a 
 - Historical opening anchor: before accepted Chapter 1; S01E01 opening baseline
 - Accepted continuation anchor: end of adopted Chapter 8 R1 under U34; Chapter 9 butterfly effects and masked naming remain candidate-only
 - Candidate endpoint record: planning/Chapter_12_R2_ENDPOINT.json
+- Endpoint/branch scope: the Chapter 8 accepted and Chapter 12 candidate pointers, older reading branch and continuation metadata are retained checkpoint records, not fresh certification of continuity at the current edge. Use `accepted_chapters` for the recorded chapter paths/hashes/receipts; resolve continuity from reviewed chapter records before new work.
 - Location: National City
 - Historical opening seal: engaged; voluntary release: True
 - Accessible superpowers: human-level while sealed

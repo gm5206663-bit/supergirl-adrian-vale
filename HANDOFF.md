@@ -29,6 +29,10 @@ Later author history: sentencing judge **Alura Zor-El**. All Fort Rozz prisoners
 
 Revised reading branch: chapters/Chapter_01_Adrian_Vale.md → chapters/Chapter_02_A_Familiar_Face.md → chapters/Chapter_03_The_Name_He_Feared.md → chapters/Chapter_04_What_Remains.md → chapters/Chapter_05_In_Plain_Sight.md → chapters/Chapter_06_Under_the_Headline.md → chapters/Chapter_07_How_Does_She_Do_It.md → chapters/Chapter_08_The_Woman_Who_Stayed.md → drafts/Chapter_09_Red_Faced_and_Named_R3.md → drafts/Chapter_10_Red_Faced_Consequence_R2.md → drafts/Chapter_11_The_Sun_R2.md → drafts/Chapter_12_The_Kiss_R2.md. Status: adopted_through_chapter_8_R1; chapter_9_R3_and_10_R2_and_11_R2_and_12_R2_candidates natural split Red Faced fights fixed plus sun recovery plus kiss meta fixed. Author facts do not silently adopt revised prose.
 
+**Historical branch clarification:** the paragraph above preserves an earlier Chapter 8–12 checkpoint. It is not the current chapter-file route. The manifest's `accepted_chapters` records the paths, hashes and receipts through the edge shown in §2. The top-level Chapter 8 accepted / Chapter 12 candidate endpoint pointers and older continuation metadata are likewise retained history; this note does not invent replacement endpoint state, promote drafts or change acceptance.
+
+**Validation provenance:** `audits/VALIDATION.md` records foundation-020 / Chapter 8, not a fresh result for the current edge. The named Drive bundle restores `902cd16b36` (41 commits behind reviewed `c91c2f1`); preserve it as historical. Run the raw verifier and selftests for present results. The CI wrapper's fixed seven-pending message is historical exception reporting, not proof of seven current hash failures; it also does not authenticate acceptance. No CI exception or gate behavior is changed here.
+
 ## 5. Forbidden now
 No invented reincarnation, System, universal immunity, low-power reset, automatic omniscience, wrongful-conviction rewrite, obligatory redemption, or automatic rage each time the seal is released. No cross-fandom mechanics. No claim to have watched episodes that were only researched through summaries.
 
